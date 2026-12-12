@@ -5,64 +5,309 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Biographies | Eh, Sino siya?</title>
-    <meta name="description" content="Discover the people behind the names through biographies and historical records.">
+    <title>Biographies | The Zamora Archives</title>
+    <meta name="description" content="Explore the Zamora family's history and the lives of people connected to its story.">
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .archive-main {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 0 22px;
+        }
+
+        .archive-intro {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .archive-intro h1 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            color: #244b35;
+            margin-bottom: 12px;
+        }
+
+        .archive-intro p {
+            color: #68736b;
+            line-height: 1.7;
+        }
+
+        .search-container {
+            max-width: 650px;
+            margin: 30px auto 45px;
+        }
+
+        #personSearch {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 16px 20px;
+            border: 1px solid #cbd5ce;
+            border-radius: 8px;
+            font-size: 16px;
+            background: white;
+        }
+
+        #personSearch:focus {
+            outline: 2px solid #426b50;
+            border-color: #426b50;
+        }
+
+        .archive-section {
+            margin-bottom: 45px;
+        }
+
+        .archive-section h2 {
+            color: #244b35;
+            font-family: Georgia, serif;
+            font-size: 25px;
+            border-bottom: 1px solid #dce4dd;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        .people-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 16px;
+        }
+
+        .person-entry {
+            display: block;
+            background: #fff;
+            border: 1px solid #e0e7e1;
+            border-radius: 9px;
+            padding: 20px;
+            text-decoration: none;
+            color: #26352c;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .person-entry:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 16px rgba(0,0,0,0.07);
+        }
+
+        .person-entry h3 {
+            color: #31583d;
+            font-size: 18px;
+            margin: 0 0 9px;
+        }
+
+        .person-entry p {
+            color: #68736b;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .person-entry .relationship {
+            display: inline-block;
+            margin-top: 12px;
+            font-size: 12px;
+            color: #52735b;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .person-entry a {
+            color: inherit;
+        }
+
+        #noResults {
+            display: none;
+            text-align: center;
+            padding: 30px;
+            color: #68736b;
+        }
+
+        .archive-note {
+            background: #f0f4f0;
+            padding: 20px;
+            border-left: 4px solid #426b50;
+            line-height: 1.7;
+            color: #48574b;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 600px) {
+            .archive-intro h1 {
+                font-size: 30px;
+            }
+
+            .people-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
-<body class="bio-page">
 
-    <header class="bio-header">
-        <div class="bio-brand">
-            <a href="index.html">Eh, Sino siya?</a>
-            <p>A Person Behind Every Name.</p>
+<body>
+
+<header>
+    <div class="bio-brand">
+        <a href="index.html">The Zamora Archives</a>
+        <p>A Person Behind Every Name.</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="historical-figures.html">Family History</a>
+        <a href="family-connections.html">Family Connections</a>
+        <a href="biographies.html">Biographies</a>
+        <a href="sources.html">Sources</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="archive-main">
+
+    <section class="archive-intro">
+        <h1>Biographies</h1>
+        <p>THE ZAMORA ARCHIVES · PEOPLE AND THEIR STORIES</p>
+        <p>
+            Explore the individuals, family relationships, and historical
+            records connected to the Zamora family.
+        </p>
+    </section>
+
+    <div class="search-container">
+        <input
+            type="search"
+            id="personSearch"
+            placeholder="Search a name, surname, or person..."
+            aria-label="Search the biographies"
+        >
+    </div>
+
+    <section class="archive-section">
+        <h2>The Zamora Family</h2>
+
+        <div class="people-grid" id="zamoraPeople">
+
+            <article class="person-entry" data-search="fructuoso samoro samoro zamoro zamora regina barroso">
+                <h3>Fructuoso Samoro</h3>
+                <p>Early family ancestor, husband of Regina Barroso.</p>
+                <span class="relationship">Earlier generation</span>
+            </article>
+
+            <article class="person-entry" data-search="marcos samoro zamoro zamora y barroso maria de guzman bogayong">
+                <h3>Marcos Samoro y Barroso</h3>
+                <p>Son of Fructuoso Samoro and Regina Barroso; husband of Maria de Guzman y Bogayong.</p>
+                <span class="relationship">Family ancestor</span>
+            </article>
+
+            <article class="person-entry" data-search="julian zamora don julian zamora y de guzman isabel reyes leyva">
+                <h3>Julián Zamora</h3>
+                <p>Also known as Don Julián Zamora y de Guzman.</p>
+                <span class="relationship">Family ancestor</span>
+            </article>
+
+            <article class="person-entry" data-search="juanito zamora sr remedios t zamora">
+                <h3>Juanito Zamora Sr.</h3>
+                <p>Son of Julián Zamora and Doña Isabel Reyes y Leyva; husband of Remedios T. Zamora.</p>
+                <span class="relationship">Son of Julián</span>
+            </article>
+
+            <article class="person-entry" data-search="ponciano zamora sr aquilina s zamora">
+                <h3>Ponciano Zamora Sr.</h3>
+                <p>Son of Julián Zamora and Doña Isabel Reyes y Leyva; husband of Aquilina S. Zamora.</p>
+                <span class="relationship">Son of Julián</span>
+            </article>
+
+            <article class="person-entry" data-search="nilda zamora jose coz sr jose zamora coz jr">
+                <h3>Nilda Zamora</h3>
+                <p>Daughter of Julián Zamora and Doña Isabel Reyes y Leyva; mother of Jose Zamora Coz Jr.</p>
+                <span class="relationship">Daughter of Julián</span>
+            </article>
+
+            <article class="person-entry" data-search="ramona zamora ramona reyes zamora augusto fernandez mary ann">
+                <h3>Ramona Zamora</h3>
+                <p>Daughter of Julián Zamora and Doña Isabel Reyes y Leyva; wife of Augusto Fernandez.</p>
+                <span class="relationship">Daughter of Julián</span>
+            </article>
+
+            <article class="person-entry" data-search="isabelita zamora bonifacio combalicer">
+                <h3>Isabelita Zamora</h3>
+                <p>Daughter of Julián Zamora and Doña Isabel Reyes y Leyva; wife of Bonifacio Combalicer.</p>
+                <span class="relationship">Daughter of Julián</span>
+            </article>
+
+            <article class="person-entry" data-search="alfredo zamora estelita del rosario soria">
+                <h3>Alfredo Zamora</h3>
+                <p>Son of Julián Zamora and Estelita Del Rosario.</p>
+                <span class="relationship">Son of Julián</span>
+            </article>
+
         </div>
+    </section>
 
-        <nav class="bio-nav">
-            <a href="index.html">Home</a>
-            <a href="biographies.html" class="active">Biographies</a>
-            <a href="sources.html">Sources</a>
-            <a href="about.html">About</a>
-        </nav>
-    </header>
+    <section class="archive-section">
+        <h2>Related Individuals</h2>
 
-    <main class="bio-main">
+        <div class="people-grid">
 
-        <section class="bio-intro">
-            <h1>Biographies</h1>
-            <p class="bio-eyebrow">THE ARCHIVE · PEOPLE AND THEIR STORIES</p>
-            <p class="bio-description">
-                Discover the people behind the names.
-            </p>
-        </section>
-
-        <section class="bio-directory">
-
-            <a class="person-card" href="mary-ann-fernandez-mendoza.html">
-
-                <div class="person-photo">
-                    <img
-                        src="images/mary-ann.jpg"
-                        alt="Mary Ann Zamora Fernandez-Mendoza"
-                    >
-                </div>
-
-                <div class="person-info">
-                    <h2>Mary Ann Zamora Fernandez-Mendoza</h2>
-                    <p>Former Civil Service Commission Commissioner</p>
-                    <span>View biography →</span>
-                </div>
-
+            <a class="person-entry"
+               href="jose-coz.html"
+               data-search="jose zamora coz jr jose coz jr calatagan mayor councilor">
+                <h3>Jose Zamora Coz Jr.</h3>
+                <p>Son of Nilda Zamora and a descendant of the Zamora family.</p>
+                <span class="relationship">View biography →</span>
             </a>
 
-        </section>
+            <a class="person-entry"
+               href="mary-ann-fernandez-mendoza.html"
+               data-search="mary ann zamora fernandez mendoza mary ann z fernandez mendoza ramona zamora">
+                <h3>Mary Ann Zamora Fernandez-Mendoza</h3>
+                <p>Daughter of Ramona Zamora and a descendant of the Zamora family.</p>
+                <span class="relationship">View biography →</span>
+            </a>
 
-    </main>
+        </div>
+    </section>
 
-    <footer class="bio-footer">
-        <p>Eh, Sino siya? · A Person Behind Every Name.</p>
-        <span>An independent biographical archive.</span>
-    </footer>
+    <p id="noResults">No matching names found. Try another spelling.</p>
+
+    <div class="archive-note">
+        <strong>Research note:</strong>
+        The surname forms Samoro, Zamoro, and Zamora are included
+        in the archive's research scope. Their historical development
+        is presented separately from confirmed family relationships.
+    </div>
+
+</main>
+
+<footer>
+    <p>The Zamora Archives · A Person Behind Every Name.</p>
+</footer>
+
+<script>
+    const searchInput = document.getElementById("personSearch");
+    const people = document.querySelectorAll("[data-search]");
+    const noResults = document.getElementById("noResults");
+
+    searchInput.addEventListener("input", function () {
+        const query = this.value.toLowerCase().trim();
+        let matches = 0;
+
+        people.forEach(function (person) {
+            const searchableText =
+                (person.innerText + " " + person.dataset.search).toLowerCase();
+
+            const found = searchableText.includes(query);
+
+            person.style.display = found ? "" : "none";
+
+            if (found) {
+                matches++;
+            }
+        });
+
+        noResults.style.display = matches === 0 ? "block" : "none";
+    });
+</script>
 
 </body>
 </html>
