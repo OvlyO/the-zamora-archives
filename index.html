@@ -1,115 +1,17 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>The Zamora Archives | Genealogy and Philippine History</title>
 
   <meta name="description" content="The Zamora Archives documents family history, genealogical relationships, historical records, and notable individuals connected with the Zamora name in the Philippines.">
 
   <meta name="theme-color" content="#f8f8f4">
+
   <link rel="stylesheet" href="style.css">
-
-  <style>
-    .home-search {
-      max-width: 680px;
-      margin: 32px 0 0;
-    }
-
-    .home-search form {
-      display: flex;
-      gap: 10px;
-    }
-
-    .home-search input {
-      flex: 1;
-      min-width: 0;
-      padding: 15px 18px;
-      border: 1px solid #cbd5ce;
-      border-radius: 7px;
-      font-size: 16px;
-      background: white;
-    }
-
-    .home-search button {
-      padding: 14px 22px;
-      border: 0;
-      border-radius: 7px;
-      background: #31583d;
-      color: white;
-      font-size: 15px;
-      cursor: pointer;
-    }
-
-    .home-search button:hover {
-      background: #24452f;
-    }
-
-    .home-search small {
-      display: block;
-      margin-top: 10px;
-      color: #68736b;
-    }
-
-    .home-person-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-      margin-top: 25px;
-    }
-
-    .home-person-card {
-      display: block;
-      padding: 23px;
-      background: white;
-      border: 1px solid #e0e7e1;
-      border-radius: 8px;
-      text-decoration: none;
-      color: inherit;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .home-person-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 5px 16px rgba(0,0,0,0.07);
-    }
-
-    .home-person-card h3 {
-      color: #31583d;
-      margin-top: 8px;
-    }
-
-    .home-person-card p {
-      color: #68736b;
-      line-height: 1.6;
-      font-size: 14px;
-    }
-
-    .home-person-card span {
-      color: #52735b;
-      font-size: 13px;
-      font-weight: bold;
-    }
-
-    .home-label {
-      color: #758078;
-      font-size: 11px;
-      letter-spacing: 1px;
-      font-weight: bold;
-    }
-
-    @media (max-width: 500px) {
-      .home-search form {
-        flex-direction: column;
-      }
-
-      .home-search button {
-        width: 100%;
-      }
-    }
-  </style>
 </head>
 
 <body>
@@ -118,7 +20,7 @@
   <div class="header-inner">
 
     <a class="brand" href="index.html" aria-label="The Zamora Archives home">
-      <span class="brand-mark" aria-hidden="true">ZA</span>
+      <span class="brand-mark">ZA</span>
 
       <span class="brand-copy">
         <strong>THE ZAMORA ARCHIVES</strong>
@@ -126,8 +28,7 @@
       </span>
     </a>
 
-    <button class="menu-toggle"
-      type="button"
+    <button class="menu-toggle" type="button"
       aria-label="Open navigation"
       aria-expanded="false"
       aria-controls="primary-navigation">
@@ -146,9 +47,10 @@
   </div>
 </header>
 
+
 <main>
 
-  <!-- HERO -->
+  <!-- HOMEPAGE INTRODUCTION -->
   <section class="home-hero">
     <div class="container hero-grid">
 
@@ -171,23 +73,6 @@
             Browse the sources →
           </a>
         </div>
-
-        <!-- SEARCH BAR -->
-        <div class="home-search">
-          <form action="biographies.html" method="get">
-            <input
-              type="search"
-              name="q"
-              placeholder="Search a person or surname..."
-              aria-label="Search biographies"
-            >
-            <button type="submit">Search</button>
-          </form>
-
-          <small>
-            Search names such as Zamora, Samoro, Julián, Nilda, or Mary Ann.
-          </small>
-        </div>
       </div>
 
       <aside class="hero-aside">
@@ -202,7 +87,7 @@
 
         <p>
           <strong>Santa Ana · Manila</strong><br>
-          Family records and property history
+          Family records and historical research
         </p>
 
         <hr>
@@ -216,20 +101,128 @@
     </div>
   </section>
 
+
+  <!-- FEATURED BIOGRAPHIES -->
+  <section class="section container">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">PEOPLE IN THE ARCHIVE</p>
+        <h2>Biographical Profiles</h2>
+      </div>
+
+      <p>
+        Individuals whose lives, family connections, and contributions
+        are documented in this archive.
+      </p>
+    </div>
+
+
+    <div class="people-list">
+
+      <!-- JOSE ZAMORA COZ JR. -->
+      <a class="person-card" href="jose-coz.html">
+
+        <div class="person-photo-wrap">
+          <img
+            class="person-photo"
+            src="jose-zamora-coz-jr.jpg.jpg"
+            alt="Photograph of Jose Zamora Coz Jr."
+          >
+        </div>
+
+        <div class="person-details">
+          <p class="person-category">
+            BIOGRAPHY · PUBLIC SERVICE AND GOVERNMENT
+          </p>
+
+          <h3>Jose Zamora Coz Jr.</h3>
+
+          <p class="person-description">
+            Filipino public servant · Calatagan, Batangas
+          </p>
+
+          <span class="person-link">Read biography →</span>
+        </div>
+
+      </a>
+
+
+      <!-- JULIAN ZAMORA -->
+      <a class="person-card" href="historical-figures.html">
+
+        <div class="person-photo-wrap">
+          <img
+            class="person-photo"
+            src="julian-zamora.jpg.jpg"
+            alt="Photograph of Julián Zamora"
+          >
+        </div>
+
+        <div class="person-details">
+          <p class="person-category">
+            BIOGRAPHY · FAMILY HISTORY
+          </p>
+
+          <h3>Julián Zamora</h3>
+
+          <p class="person-description">
+            Zamora family history · Santa Ana, Manila
+          </p>
+
+          <span class="person-link">Explore family history →</span>
+        </div>
+
+      </a>
+
+
+      <!-- MARY ANN FERNANDEZ-MENDOZA -->
+      <a class="person-card" href="mary-ann-fernandez-mendoza.html">
+
+        <div class="person-photo-wrap">
+          <img
+            class="person-photo"
+            src="mary-ann-fernandez-mendoza.jpg"
+            alt="Photograph of Mary Ann Zamora Fernandez-Mendoza"
+          >
+        </div>
+
+        <div class="person-details">
+          <p class="person-category">
+            BIOGRAPHY · PUBLIC SERVICE
+          </p>
+
+          <h3>Mary Ann Zamora Fernandez-Mendoza</h3>
+
+          <p class="person-description">
+            Former Civil Service Commission Commissioner
+          </p>
+
+          <span class="person-link">Read biography →</span>
+        </div>
+
+      </a>
+
+    </div>
+
+  </section>
+
+
   <!-- COLLECTION -->
   <section class="section container">
 
     <div class="section-heading">
       <div>
         <p class="eyebrow">THE COLLECTION</p>
-        <h2>Explore the archive</h2>
+        <h2>Explore the Archive</h2>
       </div>
 
       <p>
-        Research presented through names, relationships,
-        records, and cited references.
+        Research presented through names, relationships, records,
+        and cited references.
       </p>
     </div>
+
 
     <div class="feature-grid">
 
@@ -243,28 +236,18 @@
         <span class="card-arrow">Explore collection →</span>
       </a>
 
-      <a class="feature-card" href="family-connections.html">
-        <span class="card-index">02</span>
-        <h3>Family Connections</h3>
-        <p>
-          Explore the relationships between generations
-          and families connected to the Zamora lineage.
-        </p>
-        <span class="card-arrow">View family connections →</span>
-      </a>
-
       <a class="feature-card" href="biographies.html">
-        <span class="card-index">03</span>
+        <span class="card-index">02</span>
         <h3>Biographies</h3>
         <p>
-          Biographical entries for family members,
-          related individuals, and people in public life.
+          Biographical entries for individuals connected
+          with the family and public life.
         </p>
         <span class="card-arrow">View biographies →</span>
       </a>
 
       <a class="feature-card" href="sources.html">
-        <span class="card-index">04</span>
+        <span class="card-index">03</span>
         <h3>Sources & Records</h3>
         <p>
           Archival records, institutional publications,
@@ -274,98 +257,50 @@
       </a>
 
     </div>
+
   </section>
 
-  <!-- FAMILY HISTORY -->
+
+  <!-- FEATURED RESEARCH -->
   <section class="section section-tint">
+
     <div class="container split-section">
 
       <div>
-        <p class="eyebrow">FAMILY HISTORY</p>
+        <p class="eyebrow">FEATURED BIOGRAPHY</p>
 
-        <h2>From Samoro to Zamora</h2>
+        <h2>
+          <a href="mary-ann-fernandez-mendoza.html">
+            Mary Ann Zamora Fernandez-Mendoza
+          </a>
+        </h2>
 
-        <p>
-          The archive traces historical surname forms associated
-          with the family, including Samoro, Zamoro, and Zamora.
-          Its research begins in Calasiao, Pangasinan, and follows
-          the family's documented connections to Manila.
-        </p>
-
-        <a class="text-link" href="historical-figures.html">
-          Explore the family history →
-        </a>
-      </div>
-
-      <div class="featured-note">
-        <span>RESEARCH FOCUS</span>
-
-        <p>
-          Fructuoso Samoro, Regina Barroso, Marcos Samoro y Barroso,
-          and later generations of the Zamora family.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- FEATURED PEOPLE -->
-  <section class="section container">
-
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">PEOPLE IN THE ARCHIVE</p>
-        <h2>Featured individuals</h2>
-      </div>
-
-      <p>
-        Explore selected biographies connected to the
-        Zamora family and its wider history.
-      </p>
-    </div>
-
-    <div class="home-person-grid">
-
-      <a class="home-person-card" href="historical-figures.html">
-        <span class="home-label">FAMILY HISTORY</span>
-        <h3>Julián Zamora</h3>
-        <p>
-          Also known as Don Julián Zamora y de Guzman.
-          Associated with the family's history in Santa Ana, Manila.
-        </p>
-        <span>Explore historical record →</span>
-      </a>
-
-      <a class="home-person-card" href="mary-ann-fernandez-mendoza.html">
-        <span class="home-label">FEATURED BIOGRAPHY</span>
-        <h3>Mary Ann Zamora Fernandez-Mendoza</h3>
         <p>
           Former Civil Service Commission Commissioner,
           Career Executive Service Board Executive Director,
           and public health advocate.
         </p>
-        <span>Read biography →</span>
-      </a>
 
-      <a class="home-person-card" href="jose-coz.html">
-        <span class="home-label">RELATED INDIVIDUAL</span>
-        <h3>Jose Zamora Coz Jr.</h3>
+        <a class="text-link"
+          href="mary-ann-fernandez-mendoza.html">
+          Read the biographical profile →
+        </a>
+      </div>
+
+      <div class="featured-note">
+        <span>IN THIS ARCHIVE</span>
+
         <p>
-          Son of Nilda Zamora, connected to the Zamora family
-          through the maternal line.
+          Names are presented with their documented variants
+          and family relationships. Source references are provided
+          so readers can consult the underlying records.
         </p>
-        <span>Read biography →</span>
-      </a>
+      </div>
 
     </div>
 
-    <p style="margin-top:25px">
-      <a class="text-link" href="biographies.html">
-        Browse all biographies →
-      </a>
-    </p>
-
   </section>
+
 
   <!-- EDITORIAL PRINCIPLE -->
   <section class="section container">
@@ -377,16 +312,17 @@
     <p class="body-narrow">
       The archive identifies the records and publications behind
       its entries. A source is cited where it supports a statement,
-      and the scope of each record is respected. Readers are
-      encouraged to consult the original materials through the
-      links provided.
+      and the scope of each record is respected. Readers are encouraged
+      to consult the original materials through the links provided.
     </p>
 
   </section>
 
 </main>
 
+
 <footer class="site-footer">
+
   <div class="footer-inner">
 
     <div>
@@ -399,7 +335,9 @@
     </p>
 
   </div>
+
 </footer>
+
 
 <script src="script.js"></script>
 
