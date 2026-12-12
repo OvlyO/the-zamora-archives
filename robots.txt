@@ -1,0 +1,8 @@
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://ovlyo.github.io/the-zamora-archives/sitemap.xml
