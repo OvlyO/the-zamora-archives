@@ -1,45 +1,14 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/about.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/biographies.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/family-connections.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/historical-figures.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/jose-coz.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/julius-z-coz.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/mary-ann-fernandez-mendoza.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/sol-edgardo-zamora-coz.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ovlyo.github.io/the-zamora-archives/sources.html</loc>
-    </url>
-
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/about.html</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/biographies.html</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/family-connections.html</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/historical-figures.html</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/jose-coz.html</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/julius-z-coz.html</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/mary-ann-fernandez-mendoza.html</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/sol-edgardo-zamora-coz.html</loc></url>
+    <url><loc>https://ovlyo.github.io/the-zamora-archives/sources.html</loc></url>
 </urlset>
