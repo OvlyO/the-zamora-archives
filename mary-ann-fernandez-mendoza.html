@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,11 +11,17 @@
 <body>
 
 <header class="site-header">
-  <div class="container">
-    <a href="index.html" class="site-logo">THE ZAMORA ARCHIVES</a>
-    <p class="site-tagline">GENEALOGY · HISTORY · DOCUMENTATION</p>
-
-    <nav class="main-nav">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="The Zamora Archives home">
+      <span class="brand-mark" aria-hidden="true">ZA</span>
+      <span class="brand-copy">
+        <strong>THE ZAMORA ARCHIVES</strong>
+        <small>GENEALOGY · HISTORY · DOCUMENTATION</small>
+      </span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation"
+      aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="historical-figures.html">Family History</a>
       <a href="family-connections.html">Family Connections</a>
