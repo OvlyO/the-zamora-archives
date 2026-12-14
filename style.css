@@ -1031,3 +1031,76 @@ button:focus-visible {
     transition: none !important;
   }
 }
+
+/* BIOGRAPHIES AND SOURCES CARD IMPROVEMENTS */
+
+/* More space between biography cards */
+.people-grid {
+    gap: 22px;
+}
+
+/* Clearer green borders on clickable biography cards */
+.person-entry {
+    border: 1px solid #9bb4a0;
+    border-radius: 9px;
+    transition: border-color 0.2s ease, transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.person-entry:hover {
+    border-color: #315b47;
+    box-shadow: 0 4px 12px rgba(36, 69, 52, 0.08);
+}
+
+/* Sources card layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.archive-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+    background: #fff;
+    border: 1px solid #9bb4a0;
+    border-radius: 9px;
+}
+
+.archive-card h3 {
+    color: #244534;
+    margin-bottom: 12px;
+}
+
+.archive-card p {
+    line-height: 1.7;
+}
+
+/* Green outlined clickable buttons */
+.card-link {
+    display: inline-block;
+    margin-top: auto;
+    padding: 10px 15px;
+    border: 1px solid #315b47;
+    border-radius: 5px;
+    color: #315b47;
+    font: 12px Arial, sans-serif;
+    letter-spacing: 0.4px;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    background: #315b47;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Mobile layout */
+@media (max-width: 760px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
